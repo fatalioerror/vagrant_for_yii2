@@ -1,0 +1,10 @@
+* vagrant for yii2
+
+Vagrant config files for Yii2.
+#+begin_example
+ubuntu 24.04
+php 8.3
+mariadb-server 10.5
+#+end_example
+
+在Gentoo Linux 6.17下，vagrant 2.4.9 验证通过。
